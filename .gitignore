@@ -1,61 +1,31 @@
 # Dependencies
-
 node_modules/
-
 .venv/
-
 venv/
 
-
-
 # Next.js
-
 .next/
-
 out/
-
 frontend/tsconfig.tsbuildinfo
 
-
-
 # Python
-
 __pycache__/
-
 *.py[cod]
-
 .pytest_cache/
-
 .mypy_cache/
-
 .ruff_cache/
 
-
-
 # Environment
-
 !.env.example
 
-
-
 # OS / editors
-
 .DS_Store
-
 *.swp
 
-
-
 # Logs
-
 *.log
-
 npm-debug.log*
-
 yarn-debug.log*
-
 yarn-error.log*
-
-
 
 config.bat
